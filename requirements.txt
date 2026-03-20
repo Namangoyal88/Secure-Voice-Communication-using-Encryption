@@ -1,0 +1,4 @@
+pyaudio
+pycryptodome
+Crypto
+ipykernel
